@@ -102,6 +102,11 @@ nav a:hover{background:var(--workshop-tint)}
 .ptx-content #plain-catalog>.heading .title,.ptx-content #outline-slo>.heading .title{color:inherit!important}
 @media print{body,body.pretext,body.standalone,.ptx-content{background:#fff}.ptx-content .assemblage,.ptx-content .aside,.ptx-content figure.table{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
+/* Technical guidance uses the neutral information-box palette. */
+.ptx-content #plain-technology{background:var(--admin-tint);border-color:var(--secondary)}
+.ptx-content #plain-technology>.heading{background:var(--admin-tint);color:var(--primary)}
+.ptx-content #plain-technology>.heading .title{color:var(--primary)!important}
+
 /* Shared accessibility rules: reading copy and native PreTeXt website. */
 .skip-link{position:fixed!important;top:8px!important;left:8px!important;z-index:10000;background:#fff!important;color:#00486C!important;padding:12px 16px;border:3px solid #00486C;transform:translateY(-200%);font:700 16px/1.4 Arial,sans-serif;text-decoration:underline;transition:none!important}
 .skip-link:focus,.skip-link:focus-visible{transform:none;outline:3px solid #272923!important;outline-offset:2px}
@@ -153,7 +158,7 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 <li><a href="#sec-integrity">Academic integrity and university resources</a></li>
 </ol></details></nav><main class="ptx-content" id="main-content" tabindex="-1"><section class="article" id="math676-syllabus" tabindex="-1">
 <section class="frontmatter" id="frontmatter" tabindex="-1"><h1 class="heading" id="syllabus-title">
-<span class="title">MATH 676: Topics in Differential Equations</span><span class="subtitle">Nonlinear Waves and an Expanding Universe, Spring 2027</span>
+<span class="title">MATH 676: Topics in Differential Equations</span><span class="subtitle">Section 01: Nonlinear Waves and an Expanding Universe, Spring 2027</span>
 </h1>
 <div class="author">
 <div class="author-name">Jesús Oliver, PhD (he/him)</div>
@@ -185,12 +190,24 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </thead>
 <tbody>
 <tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Course and section</th>
+<td class="l m b0 r0 l0 t0 lines">MATH 676-01: Topics in Differential Equations</td>
+</tr>
+<tr>
 <th class="l m b0 r0 l0 t0 lines" scope="row">Instructor</th>
 <td class="l m b0 r0 l0 t0 lines">Jesús Oliver, PhD (he/him)</td>
 </tr>
 <tr>
 <th class="l m b0 r0 l0 t0 lines" scope="row">Email</th>
 <td class="l m b0 r0 l0 t0 lines">Jesus.oliver@csueastbay.edu</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Office phone</th>
+<td class="l m b0 r0 l0 t0 lines">(510) 885-2947</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Additional contact</th>
+<td class="l m b0 r0 l0 t0 lines">Canvas Inbox in our course</td>
 </tr>
 <tr>
 <th class="l m b0 r0 l0 t0 lines" scope="row">Office</th>
@@ -229,7 +246,8 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </article>
 <div class="para" id="sec-info-4">When I am in my office, I am available to chat about course content, how things are going for you, and anything else on your mind. Student hours are dedicated time for students. You do not need a polished question to come talk.</div>
 <div class="para" id="sec-info-5">Email is the best way to contact me. I try to respond within 24–48 hours, longer on weekends or holidays. For a mathematics question that is too involved to answer in writing, we can meet; if you just need a hint, I am happy to help by email. I will use Canvas announcements and class discussions for course-wide communication, and aim to return feedback and grades within ten days of the due date.</div>
-<div class="para" id="sec-info-6">Please bring the guided notes and your current work to class. If you miss a meeting, review the posted materials, connect with a classmate, and contact me when you need help getting back on track. If missed days are adding up, please come talk to me so that we can assess your situation together. Recordings, when available, supplement the class; a complete recording of every activity is not promised.</div>
+<div class="para" id="sec-info-6">You may also contact me through Canvas Inbox or my office phone. Use your CSUEB account for course communications and identify MATH 676 and your section. In messages and online discussions, use respectful language, make your question specific, and protect classmates’ privacy. For a mathematical question, include your attempt and the step you would like to discuss.</div>
+<div class="para" id="sec-info-7">Please bring the guided notes and your current work to class. If you miss a meeting, review the posted materials, connect with a classmate, and contact me when you need help getting back on track. There is no separate attendance or participation grade. Missing class does not itself produce a grade deduction, but you remain responsible for the work and assessments; the quiz makeup and homework policies below apply. If missed days are adding up, please come talk to me so that we can assess your situation together. Recordings, when available, supplement the class; a complete recording of every activity is not promised.</div>
 </section>
 <section class="section" id="sec-learn" tabindex="-1">
 <h2 class="heading hide-type">
@@ -288,7 +306,8 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Guided notes, books, and weekly preparation</span>
 </h2>
 <div class="para" id="sec-notes-2">There is no required purchased textbook. Our guided notes are the main course text. I will post and update them in Canvas, normally before the week in which we use them. Please download them to your device or print them before class. Definitions, theorem statements, examples, and space for proofs and questions will help us build the material together.</div>
-<div class="para" id="sec-notes-3">The web version of the notes may include interactive illustrations. Essential mathematical explanations will also be available in text and static form; learning goals will not depend on operating an animation.</div>
+<div class="para" id="sec-notes-3">No textbook purchase or paid software is required. Printing the guided notes is optional; you may use paper or a device to read and annotate them. Bring writing materials. For projects, use a tool you can access to prepare a readable digital poster and paper; LaTeX and programming are not required.</div>
+<div class="para" id="sec-notes-4">The web version of the notes may include interactive illustrations. Essential mathematical explanations will also be available in text and static form; learning goals will not depend on operating an animation.</div>
 <figure class="table table-like" id="tab-books"><figcaption id="tab-books-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Optional references</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-books-caption">
 <colgroup>
 <col style="width:44%">
@@ -324,8 +343,13 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </tbody>
 </table></div>
 </figure>
-<div class="para" id="sec-notes-5">Readings will be selected by topic or theorem; you do not need to acquire all these books.</div>
-<div class="para" id="sec-notes-6">Consistency matters. We meet for about 3 hours 20 minutes each week. Plan on roughly eight hours outside class for reading, attempts, revision, study groups, and project work, adjusting as needed. Progress comes from regular engagement rather than a long session just before a quiz.</div>
+<div class="para" id="sec-notes-6">Readings will be selected by topic or theorem; you do not need to acquire all these books.</div>
+<article class="assemblage assemblage-like" id="plain-technology"><h3 class="heading"><span class="title">Technology, digital skills, and support.</span></h3>
+<div class="para" id="plain-technology-2">You need regular access to Canvas and your CSUEB email, an internet connection, a current supported web browser, and a way to read PDFs and create or scan legible work into a single PDF for submission. A computer or tablet is useful; an in-class device is not required if you bring printed notes. If we arrange a remote appointment, we will agree on an accessible meeting method.</div>
+<div class="para" id="plain-technology-3">You should be able to download course files, navigate Canvas, upload and check a PDF submission, and prepare a readable project document or display. We draw on real analysis, linear algebra, multivariable calculus, ODEs, and experience reading and writing proofs; prior PDE or differential geometry is not required. Practice responsible digital scholarship: distinguish your argument from a source, record citations, check the reliability of online mathematical claims, and protect personal information. Ask early if you need help with these skills or access to technology.</div>
+<div class="para" id="plain-technology-4">For technical help, use the Canvas Help menu for 24/7 Canvas support and consult <a class="external" href="https://www.csueastbay.edu/online/students/canvas-and-technology-help.html" target="_blank">CSUEB Canvas and Technology Help</a>. For NetID, password, or campus-account issues, contact the <a class="external" href="https://sfbrn.service-now.com/esc" target="_blank">ITS Service Desk</a>. Let me know promptly if a technical problem affects your work.</div>
+</article>
+<div class="para" id="sec-notes-8">Consistency matters. We meet for about 3 hours 20 minutes each week. Plan on roughly eight hours outside class for reading, attempts, revision, study groups, and project work, adjusting as needed. Progress comes from regular engagement rather than a long session just before a quiz.</div>
 </section>
 <section class="section" id="sec-cycles" tabindex="-1">
 <h2 class="heading hide-type">
@@ -439,7 +463,8 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </figure>
 <div class="para" id="sec-grading-3">Homework has a small weight because its purpose is practice. You will show what you understand in quizzes, poster conversations, and presentations, and the homework is how you prepare for them.</div>
 <div class="para" id="sec-grading-4">There is no additional final written examination or separate participation grade. Final presentations take place in the final-exam class session and are included in Stage 2.</div>
-<figure class="table table-like" id="tab-letters"><figcaption id="tab-letters-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Letter-grade thresholds (minimum percentage)</figcaption><div class="tabular-box natural-width wide-data wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-letters-caption">
+<div class="para" id="sec-grading-5">There are no extra-credit assignments; quiz revisions provide the opportunity to recover points.</div>
+<figure class="table table-like" id="tab-letters"><figcaption id="tab-letters-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Letter-grade thresholds (minimum percentage)</figcaption><div class="tabular-box natural-width wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-letters-caption">
 <colgroup>
 <col style="width:10%">
 <col style="width:10%">
@@ -482,7 +507,7 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </tbody>
 </table></div>
 </figure>
-<div class="para" id="sec-grading-6">Your letter grade is determined by the highest threshold your weighted average reaches. I may adjust the scale to be more lenient, but will not adjust it to make a better grade harder to earn. Feedback is intended to help you understand both what is working and what to do next.</div>
+<div class="para" id="sec-grading-7">Your letter grade is determined by the highest threshold your weighted average reaches. I may adjust the scale to be more lenient, but will not adjust it to make a better grade harder to earn. Feedback is intended to help you understand both what is working and what to do next.</div>
 </section>
 <section class="section" id="sec-quizzes" tabindex="-1">
 <h2 class="heading hide-type">
@@ -512,8 +537,10 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 <h2 class="heading hide-type">
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">One project, two stages</span>
 </h2>
-<div class="para" id="sec-project-2">Your team will study a focused question and improve the same investigation over time. You will begin with a result you can explain, gather feedback, and then revise and deepen the work. A carefully understood known result and a justified variation can make an excellent graduate project; an original research theorem is not required.</div>
-<div class="para" id="sec-project-3">We will normally work in pairs, with group arrangements finalized together. Every student must be able to explain the central mathematics. Choose a starting question that can produce a real result by the poster exchange, using material from the first half of the course. For example, a wave equation with damping can lead to an expanding universe in Stage 2.</div>
+<div class="para" id="sec-project-2">
+<em class="emphasis">Late project work:</em> If you anticipate missing a project deadline or have already missed one, contact me as soon as possible to discuss your circumstances and any available options. Extensions are not automatic. Flexibility is especially limited near the end of the semester because of scheduled presentations and the university’s grade-submission deadline. Any revised deadline must be arranged with me; approved accommodations and university requirements apply.</div>
+<div class="para" id="sec-project-3">Your team will study a focused question and improve the same investigation over time. You will begin with a result you can explain, gather feedback, and then revise and deepen the work. A carefully understood known result and a justified variation can make an excellent graduate project; an original research theorem is not required.</div>
+<div class="para" id="sec-project-4">We will normally work in pairs, with group arrangements finalized together. Every student must be able to explain the central mathematics. Choose a starting question that can produce a real result by the poster exchange, using material from the first half of the course. For example, a wave equation with damping can lead to an expanding universe in Stage 2.</div>
 <article class="assemblage assemblage-like" id="plain-stage1"><h3 class="heading"><span class="title">Stage 1: An initial result and poster exchange.</span></h3>
 <div class="para" id="plain-stage1-2">The poster exchange is <em class="emphasis">Tuesday, March 23</em>, the week before spring break. There is no workshop or quiz that week. Use a digital poster or concise mathematical display; printing is not required. State your question, equation and domain, assumptions, one initial result, the main reasoning, sources, a limitation, and a proposed next step. This is a serious first result rather than a proposal without mathematics.</div>
 <div class="para" id="plain-stage1-3">During simultaneous poster conversations, each team will present and visit other teams. Each student should explain mathematics, answer questions, and give useful feedback. Afterward, submit a short revision plan identifying the most important feedback, the changes you will make, and one feasible extension.</div>
@@ -614,13 +641,13 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 </tbody>
 </table></div>
 </figure>
-<div class="para" id="sec-project-8">The proposal, revision plan, and draft are required milestones feeding these grades, not extra grade categories. Shared written work normally receives a team score; individual explanations and reflections are assessed individually. Presentation scores may differ where understanding demonstrated by explanations and answers differs.</div>
+<div class="para" id="sec-project-9">The proposal, revision plan, and draft are required milestones feeding these grades, not extra grade categories. Shared written work normally receives a team score; individual explanations and reflections are assessed individually. Presentation scores may differ where understanding demonstrated by explanations and answers differs.</div>
 </section>
 <section class="section" id="sec-calendar" tabindex="-1">
 <h2 class="heading hide-type">
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Week-by-week schedule and important dates</span>
 </h2>
-<figure class="table table-like" id="tab-weeks"><figcaption id="tab-weeks-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Class schedule</figcaption><div class="tabular-box natural-width wide-data wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-weeks-caption">
+<figure class="table table-like" id="tab-weeks"><figcaption id="tab-weeks-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Class schedule</figcaption><div class="tabular-box natural-width wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-weeks-caption">
 <colgroup>
 <col style="width:8%">
 <col style="width:46%">
@@ -849,8 +876,14 @@ main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Academic integrity and university resources</span>
 </h2>
 <div class="para" id="sec-integrity-2">Working with others is important in this course, and individual assessments will be clearly identified. Credit sources and collaborators, distinguish a source’s argument from your own extension, and submit work you understand. Unauthorized help on an individual assessment and presenting others’ or AI-generated work as your own are subject to university academic-integrity procedures. I will review concerns with attention to evidence and the applicable campus process.</div>
-<div class="para" id="sec-integrity-3">Review the university-wide syllabus information provided in Canvas, including current academic-integrity, grade-appeal, accessibility, and student-support policies. For the current institutional sources, see the <a class="external" href="https://www.csueastbay.edu/facultydevelopment/syllabus.html" target="_blank">syllabus resources</a>, <a class="external" href="https://www.csueastbay.edu/senate/policies-docs.html" target="_blank">Academic Senate policies</a>, and <a class="external" href="https://www.csueastbay.edu/academics/support-programs.html" target="_blank">academic support programs</a>. This course document supplements those policies; approved accommodations and university requirements govern where applicable.</div>
-<div class="para" id="sec-integrity-4">I will communicate substantive changes to the course plan through Canvas and in class. Our agreed grading weights and opportunities to demonstrate learning will not be changed casually or without clear notice.</div>
+<div class="para" id="sec-integrity-3">
+<em class="emphasis">Student services:</em> To access student services offered at Cal State East Bay, click on the <a class="external" href="https://mycompass.csueastbay.edu/" target="_blank">MyCompass</a> icon to get you to your one-stop online student support hub for information on academic advising, tutoring, financial aid, the library, the health center, technology support, career counseling, campus life, equity programs, and more.</div>
+<div class="para" id="sec-integrity-4">
+<em class="emphasis">Grade appeals and academic grievances:</em> If you wish to appeal your course grade at the end of the semester or have other academic concerns related to a course, please visit the university’s <a class="external" href="https://www.csueastbay.edu/aps/academic-services/academic-policies/grade-appeal.html" target="_blank">Grade Appeal and Academic Grievance (GAAG) information</a>, which explains the process.</div>
+<div class="para" id="sec-integrity-5">
+<em class="emphasis">Common university policies:</em> Please review the <a class="external" href="https://csueb.instructure.com/courses/61284/pages/university-policies" target="_blank">University Policies page in our Canvas course (CSUEB sign-in required)</a>. It provides common statements concerning academic integrity, disability accommodations, emergency procedures, protection against discrimination, harassment and retaliation, student conduct, and related resources. Also review the University Resources link in the Canvas syllabus module for technical requirements, university dates, and campus services.</div>
+<div class="para" id="sec-integrity-6">Review the university-wide syllabus information provided in Canvas, including current academic-integrity, grade-appeal, accessibility, and student-support policies. For the current institutional sources, see the <a class="external" href="https://www.csueastbay.edu/facultydevelopment/syllabus.html" target="_blank">syllabus resources</a>, <a class="external" href="https://www.csueastbay.edu/senate/policies-docs.html" target="_blank">Academic Senate policies</a>, and <a class="external" href="https://www.csueastbay.edu/academics/support-programs.html" target="_blank">academic support programs</a>. This course document supplements those policies; approved accommodations and university requirements govern where applicable.</div>
+<div class="para" id="sec-integrity-7">Unanticipated circumstances, including the need to spend more time mastering particular content, may require changes to the syllabus or schedule. I will discuss the need for substantive changes with you before making them and communicate the changes through Canvas and in class. Our agreed grading weights and opportunities to demonstrate learning will not be changed casually or without clear notice.</div>
 </section></section>
 </main>
 </div>
