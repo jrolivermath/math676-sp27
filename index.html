@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MATH 676 Spring 2027 Syllabus | Jesús Oliver | Cal State East Bay</title>
+<style>
+:root{--ink:#161616;--muted:#53636d;--accent:#bf3b10;--line:#d6dee2;--paper:#fff;--wash:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font:18px/1.65 Georgia,serif}
+a{color:#8c2c0e;text-underline-offset:3px}a:hover{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:3px solid #b65620;outline-offset:3px}
+.top{background:var(--accent);color:white;padding:15px max(24px,calc((100vw - 1120px)/2));font:600 14px/1.5 Arial,sans-serif;letter-spacing:.05em}
+.layout{max-width:1160px;margin:32px auto;display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;padding:0 24px}
+nav{position:sticky;top:20px;align-self:start;background:white;border:1px solid var(--line);border-radius:8px;padding:18px;font:14px/1.45 Arial,sans-serif}
+nav ol{padding-left:19px}nav li{padding-bottom:9px}summary{cursor:pointer;font-weight:bold}main{min-width:0;background:white;padding:32px 42px;border:1px solid var(--line);border-radius:8px}
+h1,h2,h3,figcaption{font-family:Georgia,serif;line-height:1.25}h1{font-size:32px;margin:0 0 18px}h2{font-size:23px;margin:36px 0 16px;padding-top:8px;border-top:2px solid var(--line)}h3{font-size:19px;margin:25px 0 12px}
+h1 .subtitle{display:block;font-size:20px;color:var(--muted);font-weight:400;margin-top:10px}.author-name{font:600 16px/1.5 Arial,sans-serif}.date{font:14px/1.5 Arial,sans-serif;color:var(--muted);margin:8px 0 25px}
+.heading .type,.heading-divison-mark__period,.heading-divison-mark__space{display:none}.heading .codenumber{color:var(--accent);margin-right:.4em}
+.para{margin:12px 0}.para p,p{margin:10px 0}ul{padding-left:25px}li{margin:9px 0}
+figure.table{margin:24px 0;max-width:100%}figcaption{font-size:15px;font-weight:600;margin-bottom:9px;color:var(--muted)}table{width:100%;table-layout:fixed;border-collapse:collapse;font:14px/1.5 Arial,sans-serif}td,th{border:1px solid var(--line);padding:9px 10px;vertical-align:top;overflow-wrap:anywhere}tr:first-child{background:#eaf0f2;font-weight:bold}td p,td .para{margin:0}tr:nth-child(even){background:#f8fafb}em{font-style:italic}section{scroll-margin-top:18px}
+#sec-instructor-ai{border-left:4px solid var(--accent);padding:0 0 0 18px}.type{font-weight:600}.footer{max-width:1160px;margin:0 auto 30px;padding:0 24px;color:var(--muted);font:13px/1.5 Arial,sans-serif}
+@media(max-width:850px){.layout{display:block;padding:0 14px;margin:16px auto}nav{position:static;margin-bottom:16px}nav ol{columns:2;column-gap:28px}main{padding:24px}body{font-size:17px}h1{font-size:28px}}
+@media(max-width:520px){nav ol{columns:1}main{padding:18px}table{font-size:12px}td{padding:6px}h1{font-size:25px}}
+@page{size:Letter;margin:.7in;@bottom-center{content:counter(page);font:10pt Arial}}
+@media print{body{background:white;font-size:10.5pt;line-height:1.4}.top,nav,.footer{display:none}.layout{display:block;margin:0;padding:0;max-width:none}main{border:0;padding:0;border-radius:0}h1{font-size:22pt}h2{font-size:15pt;margin-top:20pt}h3{font-size:12pt}h1,h2,h3,figcaption{break-after:avoid}table{font-size:9pt}figure.table{break-inside:auto}tr{break-inside:avoid}a{color:inherit;text-decoration:none}#sec-instructor-ai{border-left:2px solid #999;padding-left:10pt}}
+
+main{border:0;border-radius:0}nav{border-radius:0;border-color:#333;max-height:calc(100vh - 40px);overflow:auto}.top{background:white;color:#bf3b10;border-bottom:1px solid #222;font-family:Georgia,serif}.heading .codenumber{color:inherit}h1{font-size:34px}.ptx-content .frontmatter{padding-top:0}@media(max-width:850px){nav{max-height:none}}
+
+/* Oliver guided-notes palette: rust title bars, peach activity fills,
+   serif text, and plain black outline notes. Shared by both web versions. */
+:root{--oliver-rust:#bf3b10;--oliver-peach:#f0d3bd;--oliver-paper:#fff;--oliver-ink:#161616;--font-body:Georgia,"Times New Roman",serif;--font-headings:Georgia,"Times New Roman",serif;--body-text-color:#161616}
+body.pretext,body.standalone{font-family:Georgia,"Times New Roman",serif;color:var(--oliver-ink);background:white}
+.ptx-content{font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+.ptx-content .heading,.ptx-content .title,.ptx-content figcaption{font-family:Georgia,"Times New Roman",serif}
+.ptx-content h1.heading{font-weight:700;line-height:1.2}
+.ptx-content h2.heading{font-weight:700;border-top:0;border-bottom:1px solid #222;padding-bottom:10px;margin-top:2em}
+.ptx-content h3.heading{font-weight:700}
+.ptx-content a{color:#8c2c0e;text-underline-offset:3px}
+.ptx-content a:focus-visible,summary:focus-visible{outline:3px solid #1556a0;outline-offset:3px}
+.ptx-content .assemblage{display:block;border:2px solid var(--oliver-rust);border-radius:6px;background:var(--oliver-peach);padding:0 20px 12px;margin:24px 0;color:var(--oliver-ink);box-shadow:none}
+.ptx-content .assemblage>.heading{display:block;background:var(--oliver-rust);color:#fff;border:0;margin:0 -20px 14px;padding:8px 18px;font-size:1.05em;line-height:1.35;border-radius:3px 3px 0 0;font-weight:700}
+.ptx-content .assemblage>.heading .title{color:#fff}
+.ptx-content .assemblage>.heading .type,.ptx-content .assemblage>.heading .codenumber{display:none}
+.ptx-content .assemblage .heading .space{display:none}
+.ptx-content .assemblage .para{margin-top:10px;margin-bottom:10px}
+.ptx-content .assemblage ul{margin-top:12px;margin-bottom:12px}
+.ptx-content .aside{border:1px solid #111;border-radius:0;background:#fff;padding:12px 16px;margin:24px 0;box-shadow:none;color:#161616}
+.ptx-content .aside>.heading{font-family:Georgia,"Times New Roman",serif;font-size:1em;font-weight:700;margin:0 0 8px;background:transparent;color:#111}
+.ptx-content figure.table{display:block;border:2px solid var(--oliver-rust);border-radius:6px;padding:0;overflow:hidden;margin:24px 0;background:white}
+.ptx-content figure.table>figcaption{display:block;caption-side:top;order:0;background:var(--oliver-rust);color:#fff;text-align:left;margin:0;padding:8px 16px;font-size:.95em;line-height:1.4;font-weight:700;border:0}
+.ptx-content figure.table>.tabular-box{margin:0!important;padding:0;width:100%!important;overflow:auto}
+.ptx-content figure.table table{width:100%;border-collapse:collapse;table-layout:fixed;font-family:Georgia,"Times New Roman",serif;font-size:.92em;line-height:1.45}
+.ptx-content figure.table td,.ptx-content figure.table th{padding:9px 12px;border:0;border-bottom:1px solid #e5c9b5;vertical-align:top;overflow-wrap:anywhere;color:#161616}
+.ptx-content figure.table tr:first-child{background:var(--oliver-peach);font-weight:700}
+.ptx-content figure.table tr:nth-child(even){background:#fcf5ef}
+.ptx-content figure.table tr:last-child td{border-bottom:0}
+.ptx-content figure.table td .para{margin:0}
+.ptx-content #green-goals{background:var(--oliver-peach)}
+.ptx-content #plain-stage1,.ptx-content #green-stage2{border:2px solid var(--oliver-rust);border-radius:6px;padding:0 20px 12px;margin:26px 0;background:#fff}
+.ptx-content #plain-stage1>.heading,.ptx-content #green-stage2>.heading{background:var(--oliver-rust);color:#fff;margin:0 -20px 14px;padding:9px 18px;border:0;line-height:1.4;font-size:1.05em}
+.ptx-content #plain-stage1>.heading *,.ptx-content #green-stage2>.heading *{color:inherit}
+.ptx-content #sec-instructor-ai{border:1px solid #161616;border-radius:0;padding:0 20px 14px;background:#fff}
+.ptx-content #sec-instructor-ai>h2{border-bottom:1px solid #161616;padding:12px 0;margin-top:0}
+.ptx-content .frontmatter{border-bottom:2px solid var(--oliver-rust);padding-bottom:18px;margin-bottom:24px}
+@media(max-width:600px){.ptx-content .assemblage,.ptx-content #plain-stage1,.ptx-content #green-stage2{padding-left:14px;padding-right:14px}.ptx-content .assemblage>.heading,.ptx-content #plain-stage1>.heading,.ptx-content #green-stage2>.heading{margin-left:-14px;margin-right:-14px}.ptx-content figure.table td,.ptx-content figure.table th{padding:7px 8px}}
+@media print{.ptx-content .assemblage,.ptx-content figure.table,.ptx-content #plain-stage1,.ptx-content #green-stage2{overflow:visible;box-decoration-break:clone;-webkit-box-decoration-break:clone}.ptx-content h1,.ptx-content h2,.ptx-content h3,.ptx-content figcaption{break-after:avoid}.ptx-content tr{break-inside:avoid}.ptx-content .assemblage>.heading,.ptx-content #plain-stage1>.heading,.ptx-content #green-stage2>.heading,.ptx-content figure.table>figcaption{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Wada Volume 1, combination 343. Digital approximations; pale fills are tints. */
+:root{--primary:#00486C;--workshop:#B65115;--workshop-text:#FFFFFF;--learning:#EFDBA5;--learning-text:#00486C;--secondary:#6C6037;--project:#6C6037;--project-text:#FFFFFF;--stage1:#EFDBA5;--stage1-text:#00486C;--palette-ink:#272923;--palette-paper:#FDFBF7;--palette-muted:#6C6037;--palette-line:#B6B19B;--admin-tint:#F7F3E8;--learning-tint:#FBF7EA;--workshop-tint:#FBF1EA;--ink:var(--palette-ink);--muted:var(--palette-muted);--accent:var(--primary);--line:var(--palette-line);--wash:var(--palette-paper);--oliver-rust:var(--primary);--oliver-peach:var(--workshop-tint);--oliver-ink:var(--palette-ink);--oliver-paper:var(--palette-paper);--body-text-color:var(--palette-ink);--brown-wash:var(--admin-tint)}
+body.pretext,body.standalone,body,.ptx-content{background:var(--palette-paper);color:var(--palette-ink)}
+.ptx-content .frontmatter{border-bottom-color:var(--primary)}
+.ptx-content h2.heading{border-bottom-color:var(--secondary);color:var(--primary)}
+.ptx-content a,a{color:var(--primary)}
+.ptx-content a:hover,a:hover{color:var(--primary);text-decoration-thickness:2px}
+.ptx-content .assemblage{border-color:var(--primary);background:var(--workshop-tint);color:var(--palette-ink)}
+.ptx-content .assemblage>.heading{background:var(--workshop);color:var(--workshop-text)}
+.ptx-content .assemblage>.heading .title{color:inherit}
+.ptx-content #green-goals{border-color:var(--secondary);background:var(--learning-tint)}
+.ptx-content #green-goals>.heading{background:var(--learning);color:var(--learning-text)}
+.ptx-content #green-goals>.heading .title{color:var(--learning-text)!important}
+.ptx-content .aside{border-color:var(--secondary);background:var(--admin-tint);color:var(--palette-ink)}
+.ptx-content .aside>.heading{color:var(--palette-ink)}
+.ptx-content #outline-slo{border-left:5px solid var(--learning)}
+.ptx-content figure.table{border-color:var(--primary);background:var(--palette-paper)}
+.ptx-content figure.table>figcaption{background:var(--primary);color:#fff}
+.ptx-content figure.table thead tr{background:var(--admin-tint)}
+.ptx-content figure.table td,.ptx-content figure.table th{border-bottom-color:var(--palette-line);color:var(--palette-ink)}
+.ptx-content #plain-stage1{border-color:var(--secondary);background:var(--admin-tint)}
+.ptx-content #plain-stage1>.heading{background:var(--stage1);color:var(--stage1-text);border-bottom:3px solid var(--primary)}
+.ptx-content #plain-stage1>.heading .title{color:inherit!important}
+.ptx-content #green-stage2{border-color:var(--project);background:var(--workshop-tint)}
+.ptx-content #green-stage2>.heading{background:var(--project);color:var(--project-text)}
+.ptx-content #green-stage2>.heading .title{color:inherit!important}
+.ptx-content #sec-instructor-ai{border-color:var(--secondary);background:var(--admin-tint)}
+.ptx-content #sec-instructor-ai>h2{border-bottom-color:var(--secondary)}
+.top{background:var(--palette-paper);color:var(--primary);border-bottom-color:var(--secondary)}
+nav{border-color:var(--secondary);background:var(--palette-paper)}
+nav summary,nav li::marker{color:var(--primary)}
+nav a:hover{background:var(--workshop-tint)}
+.ptx-content .date,.ptx-content .subtitle,.footer{color:var(--palette-muted)}
+.ptx-content #plain-catalog,.ptx-content #outline-slo{background:#fff;border-color:var(--secondary)}
+.ptx-content #plain-catalog>.heading,.ptx-content #outline-slo>.heading{background:#fff;color:var(--palette-ink)}
+.ptx-content #plain-catalog>.heading .title,.ptx-content #outline-slo>.heading .title{color:inherit!important}
+@media print{body,body.pretext,body.standalone,.ptx-content{background:#fff}.ptx-content .assemblage,.ptx-content .aside,.ptx-content figure.table{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Shared accessibility rules: reading copy and native PreTeXt website. */
+.skip-link{position:fixed!important;top:8px!important;left:8px!important;z-index:10000;background:#fff!important;color:#00486C!important;padding:12px 16px;border:3px solid #00486C;transform:translateY(-200%);font:700 16px/1.4 Arial,sans-serif;text-decoration:underline;transition:none!important}
+.skip-link:focus,.skip-link:focus-visible{transform:none;outline:3px solid #272923!important;outline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #00486C!important;outline-offset:3px!important}
+main:focus-visible,.ptx-content section:focus-visible{outline:2px solid #00486C;outline-offset:4px}
+.ptx-content .tabular-box{max-width:100%;min-width:0}
+.ptx-content figure.table table{max-width:100%;table-layout:fixed}
+.ptx-content figure.table thead tr{background:var(--brown-wash,#f2ebe5)!important}
+.ptx-content figure.table tbody tr:first-child{font-weight:normal;background:transparent}
+.ptx-content figure.table tbody tr:nth-child(even){background:#FCFAF4}
+.ptx-content figure.table th[scope=row]{font-weight:600;text-align:left}
+.ptx-content figure.table th[scope=col]{font-weight:700;text-align:left}
+.ptx-content figure.table th .para,.ptx-content figure.table th p{margin:0}
+.ptx-content a{text-decoration:underline;text-underline-offset:.15em}
+.ptx-content #red-workshop>.heading .title,.ptx-content #red-revisions>.heading .title{color:var(--workshop-text)!important}
+.treebuttons .disabled,#ptx-content-footer .disabled{opacity:1!important;color:#6C6037!important}
+.treebuttons .disabled .name,#ptx-content-footer .disabled .name{color:#6C6037!important;opacity:1!important}
+.pretext .ptx-content-footer .button{height:auto;min-height:2.5em;line-height:1.5;overflow:visible;white-space:normal}
+.ptx-content figure.table td,.ptx-content figure.table th{overflow-wrap:anywhere;word-break:normal}
+@media(max-width:600px){body{font-size:17px}.ptx-content figure.table table{font-size:14px}.ptx-content figure.table td,.ptx-content figure.table th{padding:8px 6px}.ptx-content h2{overflow-wrap:anywhere}.ptx-content .tabular-box{overflow-x:auto}.ptx-content{min-width:0}nav{max-width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(forced-colors:active){.ptx-content .assemblage,.ptx-content .aside,.ptx-content figure.table,.ptx-content #plain-stage1,.ptx-content #green-stage2{border-color:CanvasText}.ptx-content .heading,.ptx-content figcaption{forced-color-adjust:auto}.skip-link{background:Canvas!important;color:CanvasText!important;border-color:CanvasText}}
+
+/* Preserve readable data columns while the surrounding page reflows. */
+.ptx-content .tabular-box.wide-data{overflow-x:auto;max-width:100%}
+.ptx-content .wide-data table{min-width:30rem}
+.ptx-content .wide-data:focus-visible{outline:3px solid #00486C;outline-offset:3px}
+
+.ptx-content .assemblage[id^="red-"]>.heading .title{color:var(--workshop-text)!important}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a><header class="top">CAL STATE EAST BAY  /  MATHEMATICS  /  SPRING 2027</header>
+<div class="layout">
+<nav aria-label="Syllabus contents"><details open="open"><summary>In this syllabus</summary><ol>
+<li><a href="#sec-welcome">Welcome to MATH 676</a></li>
+<li><a href="#sec-info">Course information and communication</a></li>
+<li><a href="#sec-learn">What you will learn</a></li>
+<li><a href="#sec-notes">Guided notes, books, and weekly preparation</a></li>
+<li><a href="#sec-cycles">Five workshop-quiz cycles</a></li>
+<li><a href="#sec-grading">Grading and feedback</a></li>
+<li><a href="#sec-quizzes">Quizzes and revisions</a></li>
+<li><a href="#sec-homework">Homework and collaboration</a></li>
+<li><a href="#sec-project">One project, two stages</a></li>
+<li><a href="#sec-calendar">Week-by-week schedule and important dates</a></li>
+<li><a href="#sec-ai">Student use of AI: permitted with attribution</a></li>
+<li><a href="#sec-instructor-ai">My use of AI</a></li>
+<li><a href="#sec-community">Community, accessibility, and well-being</a></li>
+<li><a href="#sec-integrity">Academic integrity and university resources</a></li>
+</ol></details></nav><main class="ptx-content" id="main-content" tabindex="-1"><section class="article" id="math676-syllabus" tabindex="-1">
+<section class="frontmatter" id="frontmatter" tabindex="-1"><h1 class="heading" id="syllabus-title">
+<span class="title">MATH 676: Topics in Differential Equations</span><span class="subtitle">Nonlinear Waves and an Expanding Universe, Spring 2027</span>
+</h1>
+<div class="author">
+<div class="author-name">Jesús Oliver, PhD (he/him)</div>
+<div class="author-info"></div>
+</div>
+</section>
+<section class="section" id="sec-welcome" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Welcome to MATH 676</span>
+</h2>
+<div class="para" id="sec-welcome-2">How do waves travel? Why do some nonlinear waves exist forever while others become singular? Can the expansion of the universe change the answer? In this course we will develop the tools of partial differential equations through a few carefully chosen models, then use them to investigate these questions.</div>
+<div class="para" id="sec-welcome-3">Energy estimates will connect our work on transport, Laplace, heat, and wave equations to nonlinear existence, propagation, and waves on simple cosmological spacetimes. You do not need a previous course in PDE or differential geometry. We will introduce the necessary ideas as they become useful, while drawing on your experience with real analysis, linear algebra, multivariable calculus, and ODEs.</div>
+<div class="para" id="sec-welcome-4">Welcome to <em class="emphasis">your</em> class: a space to pursue truth, beauty, struggle, and community. I look forward to working through difficult mathematics with you. We will make room for questions, incomplete attempts, and the revisions through which a mathematical argument becomes clear.</div>
+</section>
+<section class="section" id="sec-info" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Course information and communication</span>
+</h2>
+<figure class="table table-like" id="tab-glance"><figcaption id="tab-glance-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Course at a glance</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-glance-caption">
+<colgroup>
+<col style="width:28%">
+<col style="width:72%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Item</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Information</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Instructor</th>
+<td class="l m b0 r0 l0 t0 lines">Jesús Oliver, PhD (he/him)</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Email</th>
+<td class="l m b0 r0 l0 t0 lines">Jesus.oliver@csueastbay.edu</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Office</th>
+<td class="l m b0 r0 l0 t0 lines">SF 566</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Meetings</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesdays and Thursdays, 1:15–2:55 p.m. (100 minutes each)</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Classroom</th>
+<td class="l m b0 r0 l0 t0 lines">Art and Education, Room 0379</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Format</th>
+<td class="l m b0 r0 l0 t0 lines">In person; course materials, announcements, and submissions in Canvas</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Office hours</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesdays and Thursdays, 3:15–4:15 p.m., in SF 566, or by appointment</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Units and prerequisite</th>
+<td class="l m b0 r0 l0 t0 lines">4 units; prerequisite: MATH 675</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Final presentations</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, May 11, 2027, 12:45–2:45 p.m., in the scheduled final-exam session</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<article class="assemblage assemblage-like" id="plain-catalog"><h3 class="heading"><span class="title">Catalog description.</span></h3>
+<div class="para" id="plain-catalog-2">Topics selected from the theory of ordinary and partial differential equations, with both linear and nonlinear cases considered.</div>
+<div class="para" id="plain-catalog-3">May be repeated for credit for a maximum of 12 units. On-ground instruction; A–F grading only.</div>
+</article>
+<div class="para" id="sec-info-4">When I am in my office, I am available to chat about course content, how things are going for you, and anything else on your mind. Student hours are dedicated time for students. You do not need a polished question to come talk.</div>
+<div class="para" id="sec-info-5">Email is the best way to contact me. I try to respond within 24–48 hours, longer on weekends or holidays. For a mathematics question that is too involved to answer in writing, we can meet; if you just need a hint, I am happy to help by email. I will use Canvas announcements and class discussions for course-wide communication, and aim to return feedback and grades within ten days of the due date.</div>
+<div class="para" id="sec-info-6">Please bring the guided notes and your current work to class. If you miss a meeting, review the posted materials, connect with a classmate, and contact me when you need help getting back on track. If missed days are adding up, please come talk to me so that we can assess your situation together. Recordings, when available, supplement the class; a complete recording of every activity is not promised.</div>
+</section>
+<section class="section" id="sec-learn" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">What you will learn</span>
+</h2>
+<article class="assemblage assemblage-like" id="outline-slo"><h3 class="heading"><span class="title">Student learning outcomes.</span></h3>
+<div class="para" id="outline-slo-2">Upon successful completion of this course, students will be able to:</div>
+<div class="para logical" id="outline-slo-3">
+<ol class="decimal" id="outline-slo-3-1">
+<li id="outline-slo-3-1-1">
+<div class="para" id="outline-slo-3-1-1-1">Apply definitions and theorems of differential equations.</div>
+</li>
+<li id="outline-slo-3-1-2">
+<div class="para" id="outline-slo-3-1-2-1">Apply the techniques of differential equations to solve problems.</div>
+</li>
+</ol>
+</div>
+</article>
+<article class="assemblage assemblage-like" id="green-goals"><h3 class="heading"><span class="title">Course-specific learning goals.</span></h3>
+<div class="para logical" id="green-goals-2">
+<ul class="disc" id="green-goals-2-1">
+<li id="green-goals-2-1-1">
+<div class="para" id="green-goals-2-1-1-1">Compare characteristic transport, elliptic boundary behavior, heat smoothing, and wave propagation.</div>
+</li>
+<li id="green-goals-2-1-2">
+<div class="para" id="green-goals-2-1-2-1">Use characteristics to explain how a smooth solution of Burgers’ equation forms a shock.</div>
+</li>
+<li id="green-goals-2-1-3">
+<div class="para" id="green-goals-2-1-3-1">Compute weak derivatives, formulate a weak problem, and use appropriate Sobolev and domain-dependent inequalities.</div>
+</li>
+<li id="green-goals-2-1-4">
+<div class="para" id="green-goals-2-1-4-1">Derive energy identities and use them to prove uniqueness, stability, and finite propagation.</div>
+</li>
+<li id="green-goals-2-1-5">
+<div class="para" id="green-goals-2-1-5-1">Complete a contraction-mapping argument for local existence of a model nonlinear wave equation.</div>
+</li>
+<li id="green-goals-2-1-6">
+<div class="para" id="green-goals-2-1-6-1">Use continuation and nonlinear energy to distinguish global existence from a finite-time blow-up example.</div>
+</li>
+<li id="green-goals-2-1-7">
+<div class="para" id="green-goals-2-1-7-1">Explain the difference between pointwise decay and conservation of wave energy.</div>
+</li>
+<li id="green-goals-2-1-8">
+<div class="para" id="green-goals-2-1-8-1">Derive and interpret an energy inequality for waves on an expanding FLRW background.</div>
+</li>
+<li id="green-goals-2-1-9">
+<div class="para" id="green-goals-2-1-9-1">Read a focused mathematical source, explain an argument, respond to feedback, and complete a justified extension.</div>
+</li>
+</ul>
+</div>
+</article>
+<div class="para" id="sec-learn-4">Our emphasis is a small number of arguments you can use and explain. Some later results will be guided applications of stated theorems or introductions to research questions.</div>
+</section>
+<section class="section" id="sec-notes" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Guided notes, books, and weekly preparation</span>
+</h2>
+<div class="para" id="sec-notes-2">There is no required purchased textbook. Our guided notes are the main course text. I will post and update them in Canvas, normally before the week in which we use them. Please download them to your device or print them before class. Definitions, theorem statements, examples, and space for proofs and questions will help us build the material together.</div>
+<div class="para" id="sec-notes-3">The web version of the notes may include interactive illustrations. Essential mathematical explanations will also be available in text and static form; learning goals will not depend on operating an animation.</div>
+<figure class="table table-like" id="tab-books"><figcaption id="tab-books-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Optional references</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-books-caption">
+<colgroup>
+<col style="width:44%">
+<col style="width:56%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Reference</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Best use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Qing Han, <em class="emphasis">A Basic Course in Partial Differential Equations</em>
+</th>
+<td class="l m b0 r0 l0 t0 lines">Companion readings for classical PDE and a priori estimates</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Lawrence C. Evans, <em class="emphasis">Partial Differential Equations</em>, second edition</th>
+<td class="l m b0 r0 l0 t0 lines">Selected readings on model equations, shocks, Sobolev spaces, weak theory, and nonlinear waves</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Jonathan Luk, <em class="emphasis">Introduction to Nonlinear Wave Equations</em>
+</th>
+<td class="l m b0 r0 l0 t0 lines">
+<a class="external" href="https://web.stanford.edu/~jluk/NWnotes.pdf" target="_blank">Freely available notes</a>; selected sections, assigned with guidance</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">András Vasy, <em class="emphasis">Partial Differential Equations: An Accessible Route through Theory and Applications</em>
+</th>
+<td class="l m b0 r0 l0 t0 lines">Alternative explanations of characteristics, waves, and basic methods</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-notes-5">Readings will be selected by topic or theorem; you do not need to acquire all these books.</div>
+<div class="para" id="sec-notes-6">Consistency matters. We meet for about 3 hours 20 minutes each week. Plan on roughly eight hours outside class for reading, attempts, revision, study groups, and project work, adjusting as needed. Progress comes from regular engagement rather than a long session just before a quiz.</div>
+</section>
+<section class="section" id="sec-cycles" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Five workshop-quiz cycles</span>
+</h2>
+<div class="para" id="sec-cycles-2">The course runs in five cycles. In each one, we build the definitions and tools together, you try a homework package, we work through those problems as a class, and then you take a short quiz. Workshops are on Tuesdays, and the quiz follows on Thursday of the same week.</div>
+<article class="assemblage assemblage-like" id="red-workshop"><h3 class="heading"><span class="title">Before, during, and after the workshop.</span></h3>
+<div class="para logical" id="red-workshop-2">
+<ul class="disc" id="red-workshop-2-1">
+<li id="red-workshop-2-1-1">
+<div class="para" id="red-workshop-2-1-1-1">
+<em class="emphasis">Before the workshop:</em> make a real attempt at the homework problems and mark where you got stuck. I will normally post the package at least a week ahead. You are not expected to arrive with finished solutions.</div>
+</li>
+<li id="red-workshop-2-1-2">
+<div class="para" id="red-workshop-2-1-2-1">
+<em class="emphasis">During the workshop:</em> we work through the homework problems together, all of you and me. Share attempts, ask questions, and help assemble correct arguments. This is your chance to get feedback before the quiz.</div>
+</li>
+<li id="red-workshop-2-1-3">
+<div class="para" id="red-workshop-2-1-3-1">
+<em class="emphasis">After the workshop:</em> revise one short proof or solution, normally one to two pages, using what we discussed. The due date is the beginning of class the following Tuesday, so you can focus on the quiz first. That date is for pacing: homework stays open for full credit through Thursday, May 13.</div>
+</li>
+<li id="red-workshop-2-1-4">
+<div class="para" id="red-workshop-2-1-4-1">
+<em class="emphasis">On Thursday:</em> take a 25-minute individual quiz, followed by a short debrief and the next part of the course. Questions emphasize workshop ideas, with a modest variation rather than an unfamiliar new theory.</div>
+</li>
+</ul>
+</div>
+</article>
+<figure class="table table-like" id="tab-cycles"><figcaption id="tab-cycles-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Planned workshop and quiz dates</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-cycles-caption">
+<colgroup>
+<col style="width:42%">
+<col style="width:29%">
+<col style="width:29%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Cycle</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Workshop</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Following quiz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">1. Energy estimates and uniqueness</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, February 2</td>
+<td class="l m b0 r0 l0 t0 lines">Thursday, February 4</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">2. Weak solutions and energy spaces</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, February 23</td>
+<td class="l m b0 r0 l0 t0 lines">Thursday, February 25</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">3. Finite propagation</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, March 9</td>
+<td class="l m b0 r0 l0 t0 lines">Thursday, March 11</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">4. Nonlinear local existence</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, April 13</td>
+<td class="l m b0 r0 l0 t0 lines">Thursday, April 15</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">5. Expansion and wave behavior</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, April 27</td>
+<td class="l m b0 r0 l0 t0 lines">Thursday, April 29</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-cycles-5">I will announce any change in advance through Canvas. Each workshop occupies one 100-minute meeting. Quiz days leave 65 minutes for teaching after the quiz and a 10-minute debrief.</div>
+</section>
+<section class="section" id="sec-grading" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Grading and feedback</span>
+</h2>
+<figure class="table table-like" id="tab-grade"><figcaption id="tab-grade-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Course grade</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-grade-caption">
+<colgroup>
+<col style="width:50%">
+<col style="width:50%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Component</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Five individual quizzes</th>
+<td class="l m b0 r0 l0 t0 lines">60% (12% each)</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 1 project</th>
+<td class="l m b0 r0 l0 t0 lines">15%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 2 project</th>
+<td class="l m b0 r0 l0 t0 lines">20%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Five homework packages</th>
+<td class="l m b0 r0 l0 t0 lines">5% (1% each)</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Total</th>
+<td class="l m b0 r0 l0 t0 lines">100%</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-grading-3">Homework has a small weight because its purpose is practice. You will show what you understand in quizzes, poster conversations, and presentations, and the homework is how you prepare for them.</div>
+<div class="para" id="sec-grading-4">There is no additional final written examination or separate participation grade. Final presentations take place in the final-exam class session and are included in Stage 2.</div>
+<figure class="table table-like" id="tab-letters"><figcaption id="tab-letters-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Letter-grade thresholds (minimum percentage)</figcaption><div class="tabular-box natural-width wide-data wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-letters-caption">
+<colgroup>
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+<col style="width:10%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">A</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">A-</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">B+</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">B</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">B-</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">C+</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">C</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">C-</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">D</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">93</td>
+<td class="l m b0 r0 l0 t0 lines">90</td>
+<td class="l m b0 r0 l0 t0 lines">87</td>
+<td class="l m b0 r0 l0 t0 lines">83</td>
+<td class="l m b0 r0 l0 t0 lines">80</td>
+<td class="l m b0 r0 l0 t0 lines">77</td>
+<td class="l m b0 r0 l0 t0 lines">73</td>
+<td class="l m b0 r0 l0 t0 lines">70</td>
+<td class="l m b0 r0 l0 t0 lines">60</td>
+<td class="l m b0 r0 l0 t0 lines">&lt;60</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-grading-6">Your letter grade is determined by the highest threshold your weighted average reaches. I may adjust the scale to be more lenient, but will not adjust it to make a better grade harder to earn. Feedback is intended to help you understand both what is working and what to do next.</div>
+</section>
+<section class="section" id="sec-quizzes" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Quizzes and revisions</span>
+</h2>
+<div class="para" id="sec-quizzes-2">Quizzes ask you to demonstrate your own understanding of announced learning goals. Expect one central argument with a few linked prompts. They are individual assessments: no AI, collaboration, or outside assistance during the quiz. Any permitted reference sheet or other aid will be identified in the quiz instructions; otherwise use only writing materials. Approved accommodations apply.</div>
+<article class="assemblage assemblage-like" id="red-revisions"><h3 class="heading"><span class="title">Quiz revisions: learn from the first attempt.</span></h3>
+<div class="para" id="red-revisions-2">You may revise missed questions or parts within <em class="emphasis">ten calendar days after the graded quiz is returned</em>. The return date and deadline will be posted in Canvas; the Quiz 5 deadline will fall before course grades are due. You do not need to rewrite correct answers. Explain the error or missing justification and provide a corrected argument with the relevant hypotheses and estimates.</div>
+<div class="para" id="red-revisions-3">A successful correction can recover up to <em class="emphasis">half the points originally lost</em> on that part. Each quiz is worth 20 points, so a score of 12/20 can rise to at most 16/20. Partial corrections earn partial recovery, and an unsuccessful revision will not lower your original score. A changed answer without an explanation is insufficient.</div>
+</article>
+<div class="para" id="sec-quizzes-4">For selected central errors, I may ask you to explain your correction individually or answer a closely related question without AI. These brief checks occur in student hours or by appointment rather than as an additional quiz day. A timely written submission preserves your eligibility if my scheduling delays the follow-up. You may use the assistance permitted for revision preparation, but the argument and explanation you submit must be your own and help must be acknowledged.</div>
+<div class="para" id="sec-quizzes-5">If you miss a quiz, email me as soon as possible so that we can arrange a makeup in accordance with your circumstances and any approved accommodations. The correction policy applies after a completed, graded attempt; it does not substitute for taking a missed quiz.</div>
+</section>
+<section class="section" id="sec-homework" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Homework and collaboration</span>
+</h2>
+<div class="para" id="sec-homework-2">There are five homework packages, one for each workshop. Each is worth 1% of the course grade and includes your attempt before the workshop and one short revised proof after it. Packages are graded primarily for preparation and completeness; mathematical feedback will still address correctness, clarity, and exposition.</div>
+<div class="para" id="sec-homework-3">I strongly encourage collaboration with classmates. First give a problem your own effort, then compare ideas, ask questions, and help one another understand. Write your final submitted explanation yourself and acknowledge substantive help. A genuine attempt with a well-identified gap is useful preparation; a copied solution is not.</div>
+<div class="para" id="sec-homework-4">Upload legible handwritten or typed solutions as one PDF in Canvas. LaTeX is welcome but not required. No homework scores are automatically dropped.</div>
+<article class="assemblage assemblage-like" id="red-homework"><h3 class="heading"><span class="title">Homework stays open: full credit through Thursday, May 13.</span></h3>
+<div class="para" id="red-homework-2">Each package has a due date in Canvas to help you pace yourself. You may still turn it in after that date for <em class="emphasis">full credit</em>, and you may revise and resubmit it as many times as you like. There is no late penalty.</div>
+<div class="para" id="red-homework-3">All homework closes for good on <em class="emphasis">Thursday, May 13, at 11:59 p.m.</em>, the Thursday of finals week. That is the last day for first submissions and for revisions.</div>
+<div class="para" id="red-homework-4">I still encourage you to follow the due dates. The workshop and the quiz are built around each package, and catching up later cannot replace that preparation. If you fall behind, come talk to me and we can make a plan.</div>
+</article></section>
+<section class="section" id="sec-project" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">One project, two stages</span>
+</h2>
+<div class="para" id="sec-project-2">Your team will study a focused question and improve the same investigation over time. You will begin with a result you can explain, gather feedback, and then revise and deepen the work. A carefully understood known result and a justified variation can make an excellent graduate project; an original research theorem is not required.</div>
+<div class="para" id="sec-project-3">We will normally work in pairs, with group arrangements finalized together. Every student must be able to explain the central mathematics. Choose a starting question that can produce a real result by the poster exchange, using material from the first half of the course. For example, a wave equation with damping can lead to an expanding universe in Stage 2.</div>
+<article class="assemblage assemblage-like" id="plain-stage1"><h3 class="heading"><span class="title">Stage 1: An initial result and poster exchange.</span></h3>
+<div class="para" id="plain-stage1-2">The poster exchange is <em class="emphasis">Tuesday, March 23</em>, the week before spring break. There is no workshop or quiz that week. Use a digital poster or concise mathematical display; printing is not required. State your question, equation and domain, assumptions, one initial result, the main reasoning, sources, a limitation, and a proposed next step. This is a serious first result rather than a proposal without mathematics.</div>
+<div class="para" id="plain-stage1-3">During simultaneous poster conversations, each team will present and visit other teams. Each student should explain mathematics, answer questions, and give useful feedback. Afterward, submit a short revision plan identifying the most important feedback, the changes you will make, and one feasible extension.</div>
+<div class="para" id="plain-stage1-4">If we need more time, the backup date is Tuesday, April 6. The two class topics would trade places, the workshop and quiz dates would stay the same, and I would post a new due date for the revision plan.</div>
+</article>
+<article class="assemblage assemblage-like" id="green-stage2"><h3 class="heading"><span class="title">Stage 2: Revision, extension, and final communication.</span></h3>
+<div class="para" id="green-stage2-2">Respond visibly to the Stage 1 feedback and complete <em class="emphasis">one substantial extension</em>. Possibilities include changing a boundary condition, adding forcing or damping, comparing parameter regimes, or examining the role of a hypothesis. One careful extension is better than several shallow ones.</div>
+<div class="para" id="green-stage2-3">Submit a focused 6–8-page team paper, excluding references and optional appendices; give the final team presentation; and submit an individual reflection of roughly half a page to one page. The paper must explain the original result, what improved, the extension, and the limits of the conclusions. The reflection identifies a concrete before-and-after revision, a mathematical insight, and your contribution.</div>
+<div class="para" id="green-stage2-4">Final presentations are <em class="emphasis">Tuesday, May 11, 12:45–2:45 p.m.</em> With about twelve projects, plan on eight minutes per team including questions. Upload your slides the day before so that we can move quickly between teams. I will announce the final allocation once groups are settled. Each member speaks and answers individually directed questions.</div>
+</article>
+<figure class="table table-like" id="tab-milestones"><figcaption id="tab-milestones-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Project milestones</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-milestones-caption">
+<colgroup>
+<col style="width:34%">
+<col style="width:66%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Date</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Milestone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, February 18</th>
+<td class="l m b0 r0 l0 t0 lines">Project launch: sample questions and team formation</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, March 4</th>
+<td class="l m b0 r0 l0 t0 lines">One-page proposal due; I will check its scope and return comments</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, March 18</th>
+<td class="l m b0 r0 l0 t0 lines">Poster clinic in class; bring a draft</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Tuesday, March 23</th>
+<td class="l m b0 r0 l0 t0 lines">Stage 1 poster exchange</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, April 8</th>
+<td class="l m b0 r0 l0 t0 lines">Revision plan due</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, April 22</th>
+<td class="l m b0 r0 l0 t0 lines">Draft due: main argument and progress on the extension</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, May 6</th>
+<td class="l m b0 r0 l0 t0 lines">Project studio in class: feedback on drafts and presentation practice</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Tuesday, May 11</th>
+<td class="l m b0 r0 l0 t0 lines">Final presentations</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Thursday, May 13</th>
+<td class="l m b0 r0 l0 t0 lines">Final paper and individual reflection due</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<figure class="table table-like" id="tab-projectweights"><figcaption id="tab-projectweights-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Project components as percentages of the course grade</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-projectweights-caption">
+<colgroup>
+<col style="width:70%">
+<col style="width:30%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Component</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 1 mathematical result and display (team)</th>
+<td class="l m b0 r0 l0 t0 lines">10%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 1 individual explanation</th>
+<td class="l m b0 r0 l0 t0 lines">5%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 2 final paper (team)</th>
+<td class="l m b0 r0 l0 t0 lines">12%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 2 presentation and individual questions</th>
+<td class="l m b0 r0 l0 t0 lines">6%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Stage 2 individual reflection</th>
+<td class="l m b0 r0 l0 t0 lines">2%</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Combined project total</th>
+<td class="l m b0 r0 l0 t0 lines">35%</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-project-8">The proposal, revision plan, and draft are required milestones feeding these grades, not extra grade categories. Shared written work normally receives a team score; individual explanations and reflections are assessed individually. Presentation scores may differ where understanding demonstrated by explanations and answers differs.</div>
+</section>
+<section class="section" id="sec-calendar" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Week-by-week schedule and important dates</span>
+</h2>
+<figure class="table table-like" id="tab-weeks"><figcaption id="tab-weeks-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Class schedule</figcaption><div class="tabular-box natural-width wide-data wide-data wide-data" tabindex="0" role="region" aria-label="Scrollable data table; scroll horizontally if needed"><table class="tabular" aria-labelledby="tab-weeks-caption">
+<colgroup>
+<col style="width:8%">
+<col style="width:46%">
+<col style="width:46%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Week</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Tuesday</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Thursday</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">1</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Jan 19.</em> Model equations; transport and characteristics</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Jan 21.</em> Burgers’ equation and a first shock; energy for heat and waves</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">2</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Jan 26.</em> Laplace’s equation and maximum principles</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Jan 28.</em> The heat equation: smoothing, energy, and uniqueness tools</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">3</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 2.</em> <em class="alert">Workshop 1:</em> energy estimates and uniqueness</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 4.</em> <em class="alert">Quiz 1.</em> Weak derivatives</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">4</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 9.</em> Energy spaces, approximation, and the Poincaré inequality</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 11.</em> The weak Poisson problem</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">5</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 16.</em> Modes on an interval</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 18.</em> <em class="alert">Project launch;</em> <em class="alert">open time</em> to catch up</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">6</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 23.</em> <em class="alert">Workshop 2:</em> weak solutions and energy spaces</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Feb 25.</em> <em class="alert">Quiz 2.</em> D’Alembert’s formula and wave energy</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">7</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 2.</em> Forced waves and higher-order energy</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 4.</em> Tools for local energy; <em class="alert">proposal due</em>
+</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">8</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 9.</em> <em class="alert">Workshop 3:</em> finite propagation</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 11.</em> <em class="alert">Quiz 3.</em> The cubic wave equation</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">9</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 16.</em> Sobolev embedding and cubic estimates</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 18.</em> <em class="alert">Open meeting:</em> catch-up and poster clinic</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">10</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 23.</em> <em class="alert">Stage 1 poster exchange</em>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 25.</em> Pointwise decay of waves in three dimensions</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row"></th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Mar 30.</em> Spring break; no class</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 1.</em> Spring break; no class</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">11</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 6.</em> Fixed points and iteration (backup poster date)</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 8.</em> Continuation and global existence; <em class="alert">revision plan due</em>
+</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">12</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 13.</em> <em class="alert">Workshop 4:</em> nonlinear local existence</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 15.</em> <em class="alert">Quiz 4.</em> A focusing wave that blows up</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">13</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 20.</em> Expanding FLRW spacetimes and their wave equation</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 22.</em> Energy in an expanding universe; <em class="alert">project draft due</em>
+</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">14</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 27.</em> <em class="alert">Workshop 5:</em> expansion and wave behavior</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">Apr 29.</em> <em class="alert">Quiz 5.</em> Can expansion prevent blow-up? A nonlinear model</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">15</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">May 4.</em> <em class="alert">Open meeting:</em> finish the nonlinear model; null cancellation if time allows</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">May 6.</em> <em class="alert">Project studio:</em> feedback on drafts and presentation practice</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Finals</th>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">May 11.</em> <em class="alert">Stage 2 presentations,</em> 12:45–2:45 p.m.</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="emphasis">May 13.</em> Final paper and reflection due; <em class="alert">all homework closes;</em> no class</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-calendar-3">Open meetings are there on purpose. We will use them to finish an argument, answer questions, or slow down when a topic deserves more time. The five cycles and the two-stage project remain in place if the pacing changes.</div>
+<figure class="table table-like" id="tab-dates"><figcaption id="tab-dates-caption"><span class="type">Table</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>University dates, Spring 2027</figcaption><div class="tabular-box natural-width"><table class="tabular" aria-labelledby="tab-dates-caption">
+<colgroup>
+<col style="width:50%">
+<col style="width:50%">
+</colgroup>
+<thead>
+<tr class="header-horizontal">
+<th scope="col" class="l m b0 r0 l0 t0 lines">Event</th>
+<th scope="col" class="l m b0 r0 l0 t0 lines">Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">First day of classes</th>
+<td class="l m b0 r0 l0 t0 lines">Tuesday, January 19</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Add/drop deadline</th>
+<td class="l m b0 r0 l0 t0 lines">Monday, February 1</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Spring break; no classes</th>
+<td class="l m b0 r0 l0 t0 lines">March 29–April 2</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Last day to withdraw</th>
+<td class="l m b0 r0 l0 t0 lines">Friday, April 16</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Last MATH 676 class meeting</th>
+<td class="l m b0 r0 l0 t0 lines">Thursday, May 6</td>
+</tr>
+<tr>
+<th class="l m b0 r0 l0 t0 lines" scope="row">Last day of classes</th>
+<td class="l m b0 r0 l0 t0 lines">Friday, May 7</td>
+</tr>
+</tbody>
+</table></div>
+</figure>
+<div class="para" id="sec-calendar-5">See the <a class="external" href="https://www.csueastbay.edu/registrar/important-dates/spring-2027.html" target="_blank">Spring 2027 important dates</a> and the <a class="external" href="https://www.csueastbay.edu/students/academics-and-studying/finals/spring.html" target="_blank">spring final-exam schedule</a>. I will record course deadlines and any changes in Canvas.</div>
+</section>
+<section class="section" id="sec-ai" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Student use of AI: permitted with attribution</span>
+</h2>
+<div class="para" id="sec-ai-2">Out-of-class assignments support your learning and prepare you to explain mathematics independently. AI may help when it supports that thinking. You are not required to use AI or buy an AI subscription. If you choose to use it, use an institutionally approved tool, such as your CSU ChatGPT Edu account, and follow campus data rules.</div>
+<div class="para logical" id="sec-ai-3">
+<ul class="disc" id="sec-ai-3-1">
+<li id="sec-ai-3-1-1">
+<div class="para" id="sec-ai-3-1-1-1">
+<em class="emphasis">Permitted support:</em> ask for clarification of a definition or notation, request a hint after making your own attempt, generate additional practice, check work you have already done, or clarify prose you have written.</div>
+</li>
+<li id="sec-ai-3-1-2">
+<div class="para" id="sec-ai-3-1-2-1">
+<em class="emphasis">Your work:</em> proofs, calculations, mathematical choices, and conclusions submitted for credit must reflect your own understanding. Verify every AI suggestion; a plausible explanation can still be wrong.</div>
+</li>
+<li id="sec-ai-3-1-3">
+<div class="para" id="sec-ai-3-1-3-1">
+<em class="emphasis">Not permitted:</em> submitting generated solutions as your own; asking AI to write the assigned proof or substantial project sections; replacing your mathematical effort with generated derivations; inventing citations or results; or using AI during quizzes, individual verification, or presentation questions.</div>
+</li>
+<li id="sec-ai-3-1-4">
+<div class="para" id="sec-ai-3-1-4-1">
+<em class="emphasis">Disclosure:</em> add a short note identifying the tool, purpose, and extent of substantive assistance. You do not need to disclose private personal circumstances. Do not upload classmates’ work or identifying student information to an AI tool.</div>
+</li>
+</ul>
+</div>
+<div class="para" id="sec-ai-4">Before using AI, ask whether it will help you learn or simply help you finish. If you are unsure about a particular use, ask me. These rules do not override approved assistive-technology accommodations; we will coordinate those with Accessibility Services.</div>
+</section>
+<section class="section" id="sec-instructor-ai" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">My use of AI</span>
+</h2>
+<div class="para" id="sec-instructor-ai-2">I may use campus-approved AI tools to help prepare instructional materials, examples, rubrics, and general explanations. I review these materials for accuracy and suitability. I will not upload your assignments, exams, projects, grades, or other student records to AI tools for evaluation or feedback. I will personally evaluate your work, provide feedback, and determine all grades and academic-integrity decisions.</div>
+</section>
+<section class="section" id="sec-community" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Community, accessibility, and well-being</span>
+</h2>
+<div class="para" id="sec-community-2">I value the intellectual community we build from different experiences, identities, perspectives, and ways of learning. Please make space for one another, listen carefully, and treat questions and unfinished ideas with respect. I will strive to use inclusive and anti-racist practices and welcome feedback when I can do better. Mathematical disagreement should focus on arguments and evidence while respecting the people offering them.</div>
+<div class="para" id="sec-community-3">I am glad you are here. As your professor, I care about your success and your well-being. This course will be challenging, and we will meet those challenges together. There may be days when you need to recover, attend to another responsibility, or ask for help. Please reach out early when you can; we can discuss a reasonable plan without requiring you to share more personal information than you wish.</div>
+<div class="para" id="sec-community-4">For disability-related needs, learning accommodations, or emergency-evacuation assistance, communicate with me as early as possible and contact <a class="external" href="https://www.csueastbay.edu/accessibility/" target="_blank">Accessibility Services</a>. We will coordinate approved accommodations for timed quizzes, presentations, technology, and access to materials. Let me know about a document or website barrier so I can provide an accessible alternative.</div>
+<div class="para" id="sec-community-5">Give class and group work your attention, and communicate if you need to step away. Devices used for notes, accessibility, or course activities are welcome. Avoid unrelated distractions and respect classmates’ privacy. Do not record or distribute another student’s explanation or work without appropriate permission.</div>
+</section>
+<section class="section" id="sec-integrity" tabindex="-1">
+<h2 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Academic integrity and university resources</span>
+</h2>
+<div class="para" id="sec-integrity-2">Working with others is important in this course, and individual assessments will be clearly identified. Credit sources and collaborators, distinguish a source’s argument from your own extension, and submit work you understand. Unauthorized help on an individual assessment and presenting others’ or AI-generated work as your own are subject to university academic-integrity procedures. I will review concerns with attention to evidence and the applicable campus process.</div>
+<div class="para" id="sec-integrity-3">Review the university-wide syllabus information provided in Canvas, including current academic-integrity, grade-appeal, accessibility, and student-support policies. For the current institutional sources, see the <a class="external" href="https://www.csueastbay.edu/facultydevelopment/syllabus.html" target="_blank">syllabus resources</a>, <a class="external" href="https://www.csueastbay.edu/senate/policies-docs.html" target="_blank">Academic Senate policies</a>, and <a class="external" href="https://www.csueastbay.edu/academics/support-programs.html" target="_blank">academic support programs</a>. This course document supplements those policies; approved accommodations and university requirements govern where applicable.</div>
+<div class="para" id="sec-integrity-4">I will communicate substantive changes to the course plan through Canvas and in class. Our agreed grading weights and opportunities to demonstrate learning will not be changed casually or without clear notice.</div>
+</section></section>
+</main>
+</div>
+<footer class="footer">Generated from the instructor’s PreTeXt source. Use the supplied tagged PDF for printing or annotation.</footer>
+</body>
+</html>
